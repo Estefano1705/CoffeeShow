@@ -1,0 +1,1992 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+    <title>CoffeeShow | Home</title>
+    <meta content="" name="description">
+    <meta content="" name="keywords">
+
+    <!-- Favicons -->
+    <link href="assets/img/CoffeeShow.svg" rel="icon">
+    <!--    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">-->
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+        rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
+    <link href="assets/vendor/remixicon/remixicon.css" rel="stylesheet">
+    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
+    <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Template Main CSS File -->
+    <link href="assets/css/style.css" rel="stylesheet">
+
+    <!-- =======================================================
+    * Template Name: Vesperr - v2.2.0
+    * Template URL: https://bootstrapmade.com/vesperr-free-bootstrap-template/
+    * Author: BootstrapMade.com
+    * License: https://bootstrapmade.com/license/
+    ======================================================== -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1116586933994102');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1116586933994102&ev=PageView&noscript=1"
+    /></noscript>
+</head>
+<style>
+    .whatsapp-button {
+        position: fixed;
+        bottom: 20px;
+        /* Ajusta la distancia desde la parte inferior */
+        right: 20px;
+        /* Ajusta la distancia desde el lado derecho */
+        background-color: #2ba51a;
+        /* Color verde de WhatsApp */
+        color: white;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+        /* Asegúrate de que esté encima de otros elementos */
+        text-decoration: none;
+        transition: transform 0.3s ease;
+    }
+
+    .whatsapp-button:hover {
+        transform: scale(1.1);
+        /* Aumenta el tamaño al pasar el cursor */
+        box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    h3 {
+        font-family: "Onest", sans-serif !important;
+        font-size: clamp(1.5625rem, 1.3281rem + 0.75vw, 1.75rem) !important;
+    }
+
+    .whatsapp-button i {
+        font-size: 26px;
+        /* Tamaño del icono */
+    }
+
+    @font-face {
+        font-family: 'Onest';
+        src: url('assets/font/Onest-Regular.ttf') format('ttf');
+        font-weight: 400;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: 'Onest';
+        src: url('assets/font/Onest-Bold.ttf') format('ttf');
+        font-weight: 700;
+        font-style: normal;
+    }
+
+    @font-face {
+        font-family: 'Onest';
+        src: url('assets/font/Onest-Black.ttf') format('ttf');
+        font-weight: 900;
+        font-style: normal;
+    }
+
+    @media (max-width: 991px) {
+        #hero {
+            height: 100%;
+        }
+
+    }
+
+    * {
+        font-family: 'Onest', sans-serif !important;
+    }
+
+    .btn-rounded {
+        border-radius: 50px !important;
+        background: white !important;
+        color: #262B26 !important;
+        border: none !important;
+        font-family: 'Onest', sans-serif !important;
+        font-weight: 900 !important;
+
+    }
+
+    .nav-menu .get-started a {
+        background: white !important;
+        border: 1px solid #525651 !important;
+        color: #525651 !important;
+    }
+
+    .nav-menu,
+    .nav-menu * {
+        margin-top: 6px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .nav-menu .get-started li :first-child {
+        background: #262B26 !important;
+    }
+
+    .nav-menu {
+        font-family: 'Onest', sans-serif;
+        font-weight: 700;
+        display: grid !important;
+        place-items: center !important;
+        /* Centra tanto horizontal como verticalmente */
+        height: 100%;
+        /* Asegúrate de que el contenedor ocupe su altura completa */
+    }
+
+    .nav-menu ul li a.active {
+        background-color: #262B26 !important;
+        color: white !important;
+        /* Cambia el color de fondo al estar activo */
+    }
+
+    .mobile-nav .get-started a {
+        background: white;
+        border: 1px solid #262B26;
+        color: #262B26;
+    }
+
+    .mobile-nav .get-started .active {
+        background: #262B26;
+        color: white;
+    }
+
+    #buyTickets {
+        /*background: #262B26!important;*/
+    }
+
+    body {
+        background: #FCF9F7;
+    }
+
+    #footer {
+        /*background: #FCF9F7 !important;*/
+        background-image: url("assets/img/quito.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        overflow: hidden;
+        /*height: 35em !important;*/
+    }
+
+    #header.header-scrolled {
+        background: #FCF9F7 !important;
+        box-shadow: unset !important;
+    }
+
+    @media (min-width: 1200px) {
+
+        .container,
+        .container-lg,
+        .container-md,
+        .container-sm,
+        .container-xl {
+            max-width: 98% !important;
+        }
+    }
+
+    .mobile-nav-toggle {
+        left: 30px !important;
+        right: unset;
+        top: 36px;
+    }
+
+    #banner {
+        border: none !important;
+        border-radius: 5.25rem !important;
+        background-image: url("assets/img/barista3.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        overflow: hidden;
+        height: 82vh !important;
+    }
+
+    #header {
+        padding-top: 0px !important;
+        padding-bottom: 0px !important;
+    }
+
+    #buyTickets {
+        padding: 0px 10px !important;
+    }
+
+    #header {
+        background: #FCF9F7 !important;
+        padding: 0 !important;
+    }
+
+    .side-column {
+        background-color: #262B26;
+        height: 60px;
+        position: relative;
+        overflow: hidden;
+        /* Recorta el pseudoelemento que se sale del contenedor */
+    }
+
+    .side-left {
+        background-color: #262B26;
+        height: 60px;
+        position: relative;
+        overflow: hidden;
+        /* Recorta el pseudoelemento que se sale del contenedor */
+    }
+
+    .side-column::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 20px;
+        border-radius: 0px 11px 0px 0px;
+        background-color: #FCF9F7;
+        bottom: 0;
+        right: 0;
+        /* transform: translate(50%, 50%); */
+    }
+
+    .side-left::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 20px;
+        border-radius: 11px 0px 0px 0px;
+        background-color: #FCF9F7;
+        bottom: 0;
+        right: 0;
+        /* transform: translate(50%, 50%); */
+    }
+
+    .middle-column {
+        background-color: #262B26;
+        height: 61px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        border-radius: 0px 0px 14px 14px;
+        flex-direction: column;
+    }
+
+
+    .btn-rounded {
+        background-color: #fff;
+        color: #262B26;
+        border-radius: 999px;
+        padding: 4px 16px;
+        font-weight: bold;
+        font-size: 1.1rem;
+        border: none;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        z-index: 1;
+    }
+
+    .mobile-nav-toggle i {
+        color: #ffffff;
+    }
+
+    .card-1 {
+        border-radius: 3.5rem !important;
+        /*border-bottom-left-radius: 1rem;*/
+        /*border-bottom-right-radius: 1rem;*/
+        border: none;
+        /*border-top-left-radius: 3.5rem;*/
+        /*border-top-right-radius: 3.5rem;*/
+        background: white;
+        position: relative;
+    }
+
+    #barista {
+        border-radius: 3rem !important;
+    }
+
+    @media (max-width: 991px) {
+
+        h3 {
+            font-size: 1rem !important;
+        }
+
+        #footer {
+            /*background: #FCF9F7 !important;*/
+            background-image: url("assets/img/quitoP.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            /*height: 35em !important;*/
+        }
+
+        .middle-column {
+            height: 231px;
+        }
+
+        .side-column {
+            height: 231px;
+        }
+
+        .nav-menu {
+            display: none !important;
+        }
+
+        #hero {
+            margin-top: 215px !important;
+        }
+
+        #banner {
+            border: none !important;
+            border-radius: 2.25rem !important;
+            background-image: url("assets/img/barista2.png") !important;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            height: 85vh !important;
+        }
+
+        .overlay-image {
+            width: 13em !important;
+            bottom: -9em !important;
+            left: -9em !important;
+
+        }
+
+        #barista {
+            border-radius: 1.5rem !important;
+            height: 11rem !important;
+        }
+
+        .card-1 {
+            border-radius: 2.5rem !important;
+        }
+
+        .card-2 {
+            width: 19rem !important;
+            /*border-radius: 1rem !important;*/
+        }
+
+        .overlay-image2 {
+            width: 12em !important;
+            top: 339px !important;
+            bottom: unset !important;
+            left: -120px !important;
+
+        }
+
+        .col2 {
+
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            padding-right: 15px !important;
+            padding-left: 15px !important;
+        }
+
+        .card-1 b {
+            font-weight: 800 !important;
+            font-size: 0.8em !important;
+        }
+    }
+
+    @media (min-width: 991px) {
+
+        #hero {
+            margin-top: 95px;
+        }
+    }
+
+    .mobil-text {
+        font-size: 2rem !important;
+        font-weight: 900 !important;
+        color: white !important;
+        margin: 0.7rem !important;
+        line-height: 39px !important;
+    }
+
+    .container,
+    .container-md,
+    .container-sm {
+        max-width: 98% !important;
+    }
+
+    .mobile-nav {
+        max-height: 254px !important;
+    }
+
+    .overlay-image {
+        position: absolute;
+        /* Cambiamos a fixed para que permanezca sobre todo el body */
+        height: auto;
+        left: -250px;
+        /* Se posiciona en la esquina izquierda */
+        transform: translateY(-50%);
+        /* Ajusta la posición para estar desde la mitad de la pantalla */
+        z-index: 996;
+        /* Asegura que esté visible por encima de todo */
+        pointer-events: none;
+        /* Opcional: para que la imagen no bloquee interacciones del usuario */
+        width: 28em;
+        bottom: -829px;
+    }
+
+    .overlay-image2 {
+        position: absolute;
+        height: auto;
+        right: -200px;
+        transform: translateY(-50%) rotate(-200deg);
+        z-index: 996;
+        pointer-events: none;
+        width: 20em;
+        top: 239px;
+    }
+
+    .overlay-image3 {
+        position: absolute;
+        height: auto;
+        right: -200px;
+        transform: translateY(-50%) rotate(-200deg);
+        z-index: 996;
+        pointer-events: none;
+        width: 20em;
+        top: 29px;
+    }
+
+
+    .overlay-image4 {
+        position: absolute;
+        height: auto;
+        right: -72px;
+        transform: translateY(-50%);
+        z-index: 996;
+        pointer-events: none;
+        width: 21em;
+        bottom: 325px;
+    }
+
+    .overlay-image5 {
+        position: absolute;
+        height: auto;
+        left: -104px;
+        transform: translateY(-50%);
+        z-index: 996;
+        pointer-events: none;
+        width: 13em;
+        bottom: 150px;
+    }
+
+    p {
+        font-family: "Onest", sans-serif !important;
+        color: black !important;
+        /*font-size: 1.1em !important;*/
+        font-size: clamp(0.8125rem, 0.5781rem + 0.75vw, 1rem);
+        font-weight: 600 !important;
+        line-height: 1.2em;
+    }
+
+    .textCoffeeShow {
+        font-size: clamp(0.8125rem, 0.5781rem + 0.75vw, 1.2rem);
+        line-height: 1.1em;
+
+    }
+
+    b,
+    strong {
+        font-weight: 800 !important;
+        font-size: 1.1em !important;
+    }
+
+    .font-800 {
+        font-weight: 800 !important;
+    }
+
+    .font-600 {
+        font-weight: 600 !important;
+    }
+
+    .font-700 {
+        font-weight: 700 !important;
+    }
+
+    .font-500 {
+        font-weight: 500 !important;
+    }
+
+    .font-400 {
+        font-weight: 400 !important;
+    }
+
+    .icofont-simple-up {
+        background-color: #262B26 !important;
+    }
+
+    .text-sm-center {
+        text-align: center !important;
+    }
+
+    #hero {
+        height: 95vh !important;
+    }
+
+    .col {
+        padding-right: 0px !important;
+        padding-left: 0px !important;
+    }
+
+    #main {
+        position: relative !important;
+        overflow-x: hidden !important;
+    }
+
+
+    .card-2 {
+        position: relative;
+        border-bottom-left-radius: 3.5rem;
+        bottom: 55px;
+        border-bottom-right-radius: 3.5rem;
+        border: none;
+        width: 29rem;
+        background: white;
+    }
+
+    .content-card-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+    }
+
+    .btn-round {
+        border-radius: 50% !important;
+        background: black !important;
+    }
+
+    .bottom-0 {
+        bottom: 0px !important;
+    }
+
+    .owl-carousel .text-center {
+        padding: 15px;
+    }
+
+    .owl-carousel .card {
+        margin: 5px auto;
+        border: none;
+    }
+
+
+    .g-0 {
+        --bs-gutter-x: 0;
+        /* Elimina el espacio horizontal entre columnas */
+        --bs-gutter-y: 0;
+        /* Elimina el espacio vertical entre filas */
+    }
+
+    .row.g-0 {
+        margin-right: calc(-1 * var(--bs-gutter-x));
+        /* Ajusta los márgenes negativos */
+        margin-left: calc(-1 * var(--bs-gutter-x));
+        /* Ajusta los márgenes negativos */
+    }
+
+    .jurados {
+        border-radius: 50% 50% 8% 8% !important;
+        border: none !important;
+        letter-spacing: -1px !important;
+        /*width: 75% !important;*/
+    }
+
+    /* Configuración de los botones de navegación (centrados verticalmente y en los extremos) */
+    .owl-nav {
+        position: absolute;
+        top: 50%;
+        /* Centra los botones verticalmente dentro del carrusel */
+        width: 100%;
+        /* Ocupa todo el ancho del carrusel */
+        transform: translateY(-50%);
+        /* Ajusta la posición vertical */
+        display: flex;
+        justify-content: space-between;
+        /* Posiciona los botones en los extremos */
+        pointer-events: none;
+        /* Permite interacciones detrás de los botones */
+        z-index: 2;
+        /* Asegura que los botones estén visibles encima del contenido */
+    }
+
+    .owl-nav button {
+        background-color: #262B26 !important;
+        /* Fondo rosado para los botones */
+        color: white !important;
+        /* Color blanco para los íconos */
+        border: none;
+        /* Sin bordes */
+        border-radius: 50%;
+        /* Da forma de círculo */
+        width: 30px;
+        /* Ancho del botón */
+        height: 30px;
+        /* Alto del botón */
+        display: flex;
+        align-items: center;
+        /* Centrar el contenido verticalmente */
+        justify-content: center;
+        /* Centrar el contenido horizontalmente */
+        pointer-events: all;
+        /* Habilita clics sobre los botones */
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        /* Sombra alrededor del botón */
+        transition: transform 0.3s ease, background-color 0.3s ease;
+        /* Animación suave */
+    }
+
+    .owl-nav button:hover {
+        transform: scale(1.1);
+        /* Aumenta el tamaño al pasar el mouse */
+        /* background-color: #d9363d; */
+        /* Oscurece el color al pasar el mouse */
+        border: #FFFFFF !important;
+
+    }
+
+    .owl-nav button:focus {
+        border: #FFFFFF !important;
+    }
+
+    .owl-nav button:active {
+        border: #FFFFFF !important;
+    }
+
+    .mobile-nav .get-started a:hover {
+        background: white !important;
+        color: #262B26 !important;
+    }
+
+    a:active {
+        color: #FFFFFF !important;
+    }
+
+    a:focus {
+        color: #FFFFFF !important;
+    }
+
+    /* a:hover {
+        color: #FFFFFF !important;
+    } */
+
+    /* Ajustes específicos para cada botón */
+    .owl-nav .owl-prev {
+        position: absolute;
+        left: -58px;
+        /* Desplaza el botón izquierdo hacia afuera ligeramente */
+    }
+
+    .owl-nav .owl-next {
+        position: absolute;
+        right: 35px;
+        /* Desplaza el botón derecho hacia afuera ligeramente */
+    }
+
+    .mobile-nav-active .mobile-nav-toggle i {
+        color: #000000;
+    }
+
+    .mobile-nav-toggle {
+        top: 68px;
+        z-index: 999999 !important;
+    }
+
+    .mobile-nav a:hover,
+    .mobile-nav .active>a,
+    .mobile-nav li:hover>a {
+        /* color: #FFFFFF !important; */
+        text-decoration: none;
+    }
+
+    .nav-menu a:hover,
+    .nav-menu .active>a,
+    .nav-menu li:hover>a {
+        /* color: #FFFFFF !important; */
+        text-decoration: none;
+    }
+
+    .align-items-start {
+        align-items: flex-start !important;
+    }
+
+    p {
+        font-size: 1rem !important;
+    }
+
+    @media (min-width: 992px) {
+        #hero .card-container {
+            display: flex;
+            align-items: center;
+            min-height: 50vh;
+
+        }
+
+
+        #hero .card-body {
+            display: flex;
+            align-items: center;
+            /* Centrar contenido verticalmente */
+            text-align: center;
+            /* Opcional para centrar texto */
+            width: 100%;
+
+        }
+    }
+
+
+    @media (min-width: 1900px) and (max-width: 6000px) {
+        .col-xxl-8 {
+            -ms-flex: 0 0 83.333333%;
+            flex: 0 0 83.333333%;
+            max-width: 83.333333%;
+        }
+    }
+
+    .nav-menu a {
+        font-size: 0.9rem !important;
+    }
+
+    p {
+        font-size: 1.1rem !important;
+    }
+
+    .nav-menu,
+    .nav-menu * {
+        margin-top: 6px !important;
+        margin-bottom: 6px !important;
+    }
+
+    .btn-coffe {
+        background-color: #A28066 !important;
+    }
+
+
+    /* ----------------------------------------------------- */
+    /* Línea divisoria arriba de logos */
+    .sponsors-divider {
+        border: 0;
+        border-top: 2px solid #ccc;
+        /* ajusta color y grosor */
+        margin: 2rem auto 3rem;
+        width: 80%;
+        /* ancho más corto que el contenedor */
+    }
+
+    .logo-grid {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 20px; /* Espaciado entre elementos */
+        padding: 20px;
+    }
+
+    .logo-item img {
+        width: 100%;
+        height: auto; /* Mantén la proporción de las imágenes */
+        max-height: 100px; /* Opcional: ajusta el tamaño máximo para una mejor presentación */
+        object-fit: contain; /* Asegura que las imágenes no se deformen */
+    }
+
+    @media (max-width: 1200px) {
+        .logo-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+
+    @media (max-width: 768px) {
+        .logo-grid {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    @media (max-width: 576px) {
+        .logo-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+</style>
+
+<body>
+
+    <!-- ======= Header ======= -->
+    <header id="header" class="fixed-top d-flex align-items-center">
+        <div class="container container-header align-items-center px-0" style="max-width:100% !important;">
+            <div class="row" id="buyTickets">
+                <div class="col side-column"></div>
+                <div class="col-auto px-1 px-lg-3 middle-column d-flex justify-content-center align-items-center">
+                    <img class="img-fluid d-lg-none d-sm-block" src="assets/img/coffeShowWhite.svg" alt=""
+                        style="width: 200px; margin: 17px;">
+
+                    <button class="btn btn-rounded btn-coffe">
+                        <!--                    <i class="icofont-ticket"></i>-->
+                        <img src="assets/img/ticket.svg" alt="" style="width: 30px;">
+
+
+                        <a href="https://redtickets.ec/evento/COFFEE-SHOW-2025/1588/ " style="font-weight: 900 !important;margin-bottom: 0px !important; color: white ;">COMPRAR
+                            ENTRADAS</a>
+                    </button>
+
+                </div>
+                <div class="col side-column side-left"></div>
+            </div>
+            <nav class="nav-menu d-none d-lg-block justify-content-center">
+                <ul>
+                    <li class="get-started "><a href="index.html">Home</a></li>
+                    <li class="get-started"><a href="serParte.html">Quiero ser parte del evento</a></li>
+                    <li class="get-started"><a class="active" href="organizadores.html">Organizadores</a></li>
+                    <li class="get-started"><a href="contactanos.html">Contáctanos</a></li>
+                </ul>
+            </nav><!-- .nav-menu -->
+
+        </div>
+    </header><!-- End Header -->
+
+    <!-- ======= Hero Section ======= -->
+
+    <section id="hero" class="">
+        <div class="container">
+            <!-- <img src="assets/img/coffee.png" alt="Overlay Image" class="overlay-image3 d-lg-none"> -->
+
+            <div class="card card-container" id="banner">
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-lg-1 d-none d-lg-block">
+
+                        </div>
+                        <div class="col-lg-6 col-xxl-8 col-xl-6 ml-5 mt-5 mt-xl-2 px-0 d-none d-lg-block">
+                            <img src="assets/img/coffeeshow2.svg" style="width: 450px;" alt="logo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <main id="main">
+        <section>
+            <div class="container">
+                <img src="assets/img/coffee.png" alt="Overlay Image" class="overlay-image2 d-none d-lg-block">
+                <img src="assets/img/coffee.png" alt="Overlay Image" class="overlay-image2 d-lg-none">
+                <div class="row justify-content-center align-items-start text-center">
+                    <div class="col-12 col-lg-4 mb-4 mb-lg-0" data-aos="fade-up" data-aos-delay="150">
+                        <img src="assets/img/quienEsWom.svg" class="mb-4" style="max-width: 100%;" alt="quien es CoffeeShow">
+                        <p class="text-justify" style="font-weight: 300 !important;">
+                            Somos una agencia de publicidad full service
+                            con 14 años de experiencia.
+                        </p>
+                        <p class="text-justify" style="font-weight: 300 !important;">Apasionados por crear, ideas,
+                            campañas y
+                            eventos que den de qué hablar.</p>
+                    </div>
+                    <div class="col-12 col-lg-4" data-aos="fade-up" data-aos-delay="150">
+                        <img src="assets/img/manoCafe.svg" class="img-fluid" style="max-width: 60vw; max-height: 40vh;"
+                            alt="cupCoffee">
+                    </div>
+
+                </div>
+                <div class="row justify-content-center align-items-start text-center mt-4">
+                    <div class="col-12" data-aos="fade-up" data-aos-delay="150">
+                        <iframe src="https://www.youtube.com/embed/GKDX2C-vrBo" title="CoffeeShow - Reel Event"
+                            allowfullscreen class="w-75" style="height: 500px;border-radius: 1.5rem;box-shadow: -9px 9px 30px rgb(0 0 0 / 72%);"></iframe>
+                    </div>
+                </div>
+        </section>
+        <!-- End About Us Section -->
+
+        <section class="pt-0 mt-4 pb-2" style="background: #aeaeae;color: black ">
+            <div class="container">
+                <div class="row justify-content-center align-items-center py-4">
+                    <div class="col-11 col-lg-12 text-center my-4">
+                        <h3 class="font-700 text-white">Grandes Marcas han confiado en nosotros durante estos 14 años.
+                        </h3>
+                    </div>
+                    <div class="col-6 col-sm-4 text-center px-2 col-lg-2">
+                        <img class="w-75" src="assets/img/chevrolet.png" alt="">
+                    </div>
+                    <div class="col-6 col-sm-4 text-center px-2 col-lg-2">
+                        <img class="w-75" src="assets/img/moderna.png" alt="">
+                    </div>
+                    <div class="col-6 col-sm-4 text-center px-2 col-lg-2">
+                        <img class="w-75" src="assets/img/arca.png" alt="">
+                    </div>
+                    <div class="col-6 col-sm-4 text-center px-2 col-lg-2">
+                        <img class="w-75" src="assets/img/vita.png" alt="">
+                    </div>
+                    <div class="col-6 col-sm-4 text-center px-2 col-lg-2">
+                        <img class="w-75" src="assets/img/roche.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="footer">
+            <img src="assets/img/blur.png" alt="Overlay Image" class="overlay-image4 d-none d-lg-block">
+            <img src="assets/img/cofeeBlur.png" alt="Overlay Image" class="overlay-image5 d-lg-none">
+            <div class="row justify-content-center py-4 mt-0 mt-lg-4">
+                <div class="col-8 col-lg-3 text-lg-right text-center pr-lg-5 mb-3 mb-lg-0">
+                    <img src="assets/img/coffee.svg" alt="Overlay Image" style="width: 70%" class="img-fluid">
+                </div>
+                <div class="col-9 col-lg-3 text-justify">
+                    <p class="">
+                        <span style="font-weight: 300 !important;">Vive el Coffee Show, donde cada sorbo, cada
+                            sabor y cada momento serán inolvidables.</span>
+                        <br>
+                        <b>¡Te esperamos!</b>
+                    </p>
+                    <h5 style="color: #A28066; font-weight: 900; font-size: 20px;">
+                        Coffee, Music and Good Vibes
+                    </h5>
+                </div>
+            </div>
+            <!-- Sponsors / Partners -->
+            <div class="container my-5">
+                <!-- Línea divisoria -->
+                <hr class="sponsors-divider">
+
+                <div class="row justify-content-center" style="padding-left: 10%; padding-right: 10%;">
+                    <div class="col-12">
+                        <div class="logo-grid">
+                            <!-- Ejemplos de logos -->
+                            <a class="logo-item" href="#" aria-label="Nescafé">
+                                <img loading="lazy" src="assets/img/logos/nescafe.png" alt="Nescafé">
+                            </a>
+                            <a class="logo-item" href="#" aria-label="Nature's Heart">
+                                <img loading="lazy" src="assets/img/logos/naturesheart.png" alt="Nature's Heart">
+                            </a>
+                            <a class="logo-item" href="#" aria-label="Reylácteos">
+                                <img loading="lazy" src="assets/img/logos/reylacteos.png" alt="Reylácteos">
+                            </a>
+                            <a class="logo-item" href="#" aria-label="Zeus">
+                                <img loading="lazy" src="assets/img/logos/zeus.png" alt="Zeus">
+                            </a>
+                            <a class="logo-item" href="#" aria-label="OraSi">
+                                <img loading="lazy" src="assets/img/logos/orasi.png" alt="OraSi">
+                            </a>
+                            <a class="logo-item" href="#" aria-label="Huana">
+                                <img loading="lazy" src="assets/img/logos/huana.png" alt="Huana">
+                            </a>
+<!--                            <a class="logo-item" href="#" aria-label="Río Intag">-->
+<!--                                <img loading="lazy" src="assets/img/logos/riointag.png" alt="Río Intag">-->
+<!--                            </a>-->
+                            <a class="logo-item" href="#" aria-label="Sinners">
+                                <img loading="lazy" src="assets/img/logos/sinners.png" alt="Sinners">
+                            </a>
+                            <a class="logo-item" href="#" aria-label="Irene">
+                                <img loading="lazy" src="assets/img/logos/irene.png" alt="Irene">
+                            </a>
+                            <a class="logo-item" href="#" aria-label="Pacari">
+                                <img loading="lazy" src="assets/img/logos/pacari.png" alt="Pacari">
+                            </a>
+<!--                            <a class="logo-item" href="#" aria-label="La Casa de la Humita">-->
+<!--                                <img loading="lazy" src="assets/img/logos/tamal.png" alt="La Casa de la Humita">-->
+<!--                            </a>-->
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row justify-content-center" style="margin-top: 250px!important;">
+                <div class="col-9 col-lg-3 text-center">
+                    <div class="row mb-4 align-items-center">
+                        <div class="col-lg-5 col-6">
+                            <h3 class="mb-0" style="color: black; font-weight: 900 !important;">
+                                Síguenos:
+                            </h3>
+                        </div>
+                        <div class="col-lg-7 col-6 d-flex justify-content-center">
+                            <a href="https://www.tiktok.com/@coffeeshowec"><img class="img-fluid"
+                                    width="70%" src="assets/img/tiktok.png" alt=""></a>
+                            <a href="https://www.facebook.com/CoffeeeShowEc/"><img class="img-fluid"
+                                    width="70%" src="assets/img/facebook.png" alt=""></a>
+                            <a href="https://www.instagram.com/CoffeeShowec/"><img class="img-fluid" width="70%"
+                                    src="assets/img/instagram.png" alt=""></a>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+                            <img src="assets/img/eventoWom.png" alt="Overlay Image" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <section class="m-0 p-0" style="background: #FFFFFF">
+            <div class="row justify-content-around text-sm-center p-4">
+                <div class="col-lg-5 col-12">
+                    <p class="mb-0">@CoffeeShowEcuador2025 - Todos los Derechos Reservados</p>
+                </div>
+                <div class="col-lg-3 col-12">
+                    <p class="mb-0">Powered & designed by CoffeeShow</p>
+                </div>
+            </div>
+        </section>
+        <!-- ======= Counts Section ======= -->
+        <!--    <section id="counts" class="counts">-->
+        <!--        <div class="container">-->
+
+        <!--            <div class="row">-->
+        <!--                <div class="image col-xl-5 d-flex align-items-stretch justify-content-center justify-content-xl-start"-->
+        <!--                     data-aos="fade-right" data-aos-delay="150">-->
+        <!--                    <img src="assets/img/laser.jpg" alt="" class="img-fluid">-->
+        <!--                </div>-->
+
+        <!--                <div class="col-xl-7 d-flex align-items-stretch pt-4 pt-xl-0" data-aos="fade-left" data-aos-delay="300">-->
+        <!--                    <div class="content d-flex flex-column justify-content-center">-->
+        <!--                        <div class="row">-->
+        <!--                            <div class="col-md-6 d-md-flex align-items-md-stretch">-->
+        <!--                                <div class="count-box">-->
+        <!--                                    <i class="icofont-simple-smile"></i>-->
+        <!--                                    <span data-toggle="counter-up">30</span>-->
+        <!--                                    <p><strong>Clientes Felices</strong> El 100% de nuestros clientes quedan satisfechos-->
+        <!--                                        con nuestros-->
+        <!--                                        servicios y productos.</p>-->
+        <!--                                </div>-->
+        <!--                            </div>-->
+
+        <!--                            <div class="col-md-6 d-md-flex align-items-md-stretch">-->
+        <!--                                <div class="count-box">-->
+        <!--                                    <i class="icofont-engineer"></i>-->
+        <!--                                    <span data-toggle="counter-up">35</span>-->
+        <!--                                    <p><strong>Trabajos</strong> receptados,procesados, diseñados y entregados con los-->
+        <!--                                        mas altos-->
+        <!--                                        estandares de calidad </p>-->
+        <!--                                </div>-->
+        <!--                            </div>-->
+
+        <!--                            <div class="col-md-6 d-md-flex align-items-md-stretch">-->
+        <!--                                <div class="count-box">-->
+        <!--                                    <i class="icofont-clock-time"></i>-->
+        <!--                                    <span data-toggle="counter-up">1</span>-->
+        <!--                                    <p><strong>Año de experiencia</strong> Trabajamos arduamente para satisfacer todas-->
+        <!--                                        las necesidaes de-->
+        <!--                                        nuestros clientes </p>-->
+        <!--                                </div>-->
+        <!--                            </div>-->
+
+        <!--                            <div class="col-md-6 d-md-flex align-items-md-stretch">-->
+        <!--                                <div class="count-box">-->
+        <!--                                    <i class="icofont-business-man"></i>-->
+        <!--                                    <span data-toggle="counter-up">20</span>-->
+        <!--                                    <p><strong>Proveedores</strong> que garantizan la calidad y diseño de nuestros-->
+        <!--                                        productos y/o-->
+        <!--                                        servicios. Además que garantizan el stock continuo-->
+        <!--                                        de nuestros productos-->
+        <!--                                    </p>-->
+        <!--                                </div>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>&lt;!&ndash; End .content&ndash;&gt;-->
+        <!--                </div>-->
+        <!--            </div>-->
+
+        <!--        </div>-->
+        <!--    </section>&lt;!&ndash; End Counts Section &ndash;&gt;-->
+
+        <!-- ======= Services Section ======= -->
+        <!--    <section id="services" class="services">-->
+        <!--        <div class="container">-->
+
+        <!--            <div class="section-title" data-aos="fade-up">-->
+        <!--                <h2>Servicios</h2>-->
+        <!--                <p>Ponemos a disposición varios servicios</p>-->
+        <!--            </div>-->
+
+        <!--            <div class="row">-->
+        <!--                <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">-->
+        <!--                    <div class="icon-box" data-aos="fade-up" data-aos-delay="100">-->
+        <!--                        <div class="icon"><i class="bx bx-bullseye"></i></div>-->
+        <!--                        <h4 class="title"><a href="">Corte Laser</a></h4>-->
+        <!--                        <p class="description">Servicio de corte laser en madera, mdf, acrilico, cartón, fomix hasta de-->
+        <!--                            10mm. </p>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--                <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">-->
+        <!--                    <div class="icon-box" data-aos="fade-up" data-aos-delay="200">-->
+        <!--                        <div class="icon"><i class="bx bx-message-square-edit"></i></div>-->
+        <!--                        <h4 class="title"><a href="">Grabado Laser</a></h4>-->
+        <!--                        <p class="description">Servicio de grabado y troquelado laser en madera, mdf, acrilico, foamix,-->
+        <!--                            cartón.-->
+        <!--                        </p>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--                <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">-->
+        <!--                    <div class="icon-box" data-aos="fade-up" data-aos-delay="300">-->
+        <!--                        <div class="icon"><i class="bx bx-paper-plane"></i></div>-->
+        <!--                        <h4 class="title"><a href="">Tarjetería</a></h4>-->
+        <!--                        <p class="description">Ofrecemos arjetas e invitaciones en todo tipo de materiales. Diseños-->
+        <!--                            preestablecidos y personalizados</p>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--                <div class="col-md-6 col-lg-3 d-flex align-items-stretch mb-5 mb-lg-0">-->
+        <!--                    <div class="icon-box" data-aos="fade-up" data-aos-delay="400">-->
+        <!--                        <div class="icon"><i class="bx bx-gift"></i></div>-->
+        <!--                        <h4 class="title"><a href="">Decoración y Regalos</a></h4>-->
+        <!--                        <p class="description">Decora tu oficina u hogar con los productos que te ofrecemos. O a su vez-->
+        <!--                            sorprende-->
+        <!--                            a alguien con un detalle personalizado</p>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--            </div>-->
+
+        <!--        </div>-->
+        <!--    </section>&lt;!&ndash; End Services Section &ndash;&gt;-->
+
+        <!-- ======= More Services Section ======= -->
+        <!-- <section id="more-services" class="more-services">
+  <div class="container">
+
+    <div class="row">
+      <div class="col-md-6 d-flex align-items-stretch">
+        <div class="card" style='background-image: url("assets/img/more-services-1.jpg");' data-aos="fade-up" data-aos-delay="100">
+          <div class="card-body">
+            <h5 class="card-title"><a href="">Lobira Duno</a></h5>
+            <p class="card-text">Lorem ipsum dolor sit amet, consectetur elit, sed do eiusmod tempor ut labore et dolore magna aliqua.</p>
+            <div class="read-more"><a href="#"><i class="icofont-arrow-right"></i> Read More</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 d-flex align-items-stretch mt-4 mt-md-0">
+        <div class="card" style='background-image: url("assets/img/more-services-2.jpg");' data-aos="fade-up" data-aos-delay="200">
+          <div class="card-body">
+            <h5 class="card-title"><a href="">Limere Radses</a></h5>
+            <p class="card-text">Sed ut perspiciatis unde omnis iste natus error sit voluptatem doloremque laudantium, totam rem.</p>
+            <div class="read-more"><a href="#"><i class="icofont-arrow-right"></i> Read More</a></div>
+          </div>
+        </div>
+
+      </div>
+      <div class="col-md-6 d-flex align-items-stretch mt-4">
+        <div class="card" style='background-image: url("assets/img/more-services-3.jpg");' data-aos="fade-up" data-aos-delay="100">
+          <div class="card-body">
+            <h5 class="card-title"><a href="">Nive Lodo</a></h5>
+            <p class="card-text">Nemo enim ipsam voluptatem quia voluptas sit aut odit aut fugit, sed quia magni dolores.</p>
+            <div class="read-more"><a href="#"><i class="icofont-arrow-right"></i> Read More</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 d-flex align-items-stretch mt-4">
+        <div class="card" style='background-image: url("assets/img/more-services-4.jpg");' data-aos="fade-up" data-aos-delay="200">
+          <div class="card-body">
+            <h5 class="card-title"><a href="">Pale Treda</a></h5>
+            <p class="card-text">Nostrum eum sed et autem dolorum perspiciatis. Magni porro quisquam laudantium voluptatem.</p>
+            <div class="read-more"><a href="#"><i class="icofont-arrow-right"></i> Read More</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>End More Services Section -->
+
+        <!-- ======= Features Section ======= -->
+        <!--    <section id="features" class="features">-->
+        <!--        <div class="container">-->
+
+        <!--            <div class="section-title" data-aos="fade-up">-->
+        <!--                <h2>¿ Por qué comprar con nosotros ?</h2>-->
+        <!--                <p>Razones por la cual elegirnos</p>-->
+        <!--            </div>-->
+
+        <!--            <div class="row" data-aos="fade-up" data-aos-delay="300">-->
+        <!--                <div class="col-lg-3 col-md-4">-->
+        <!--                    <div class="icon-box">-->
+        <!--                        <i class="ri-shopping-bag-2-fill" style="color: #ffbb2c;"></i>-->
+        <!--                        <h3><a href="">Garantia</a></h3>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4 mt-md-0">-->
+        <!--                    <div class="icon-box">-->
+        <!--                        <i class="ri-hammer-line" style="color: #5578ff;"></i>-->
+        <!--                        <h3><a href="">Durabilidad</a></h3>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4 mt-md-0">-->
+        <!--                    <div class="icon-box">-->
+        <!--                        <i class="ri-speed-fill" style="color: #e80368;"></i>-->
+        <!--                        <h3><a href="">Rapidez</a></h3>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4 mt-lg-0">-->
+        <!--                    <div class="icon-box">-->
+        <!--                        <i class="ri-luggage-cart-line" style="color: #e361ff;"></i>-->
+        <!--                        <h3><a href="">Entregas a Domicilio</a></h3>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4">-->
+        <!--                    <div class="icon-box">-->
+        <!--                        <i class="ri-mickey-fill" style="color: #47aeff;"></i>-->
+        <!--                        <h3><a href="">Personalización Total</a></h3>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4">-->
+        <!--                    <div class="icon-box">-->
+        <!--                        <i class="ri-hand-coin-line" style="color: #ffa76e;"></i>-->
+        <!--                        <h3><a href="">Precios acequibles</a></h3>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4">-->
+        <!--                    <div class="icon-box">-->
+        <!--                        <i class="ri-calendar-2-line" style="color: #11dbcf;"></i>-->
+        <!--                        <h3><a href="">Entregas Programadas</a></h3>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4">-->
+        <!--                    <div class="icon-box">-->
+        <!--                        <i class="ri-price-tag-2-line" style="color: #4233ff;"></i>-->
+        <!--                        <h3><a href="">Calidad</a></h3>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                &lt;!&ndash; <div class="col-lg-3 col-md-4 mt-4">-->
+        <!--                  <div class="icon-box">-->
+        <!--                    <i class="ri-anchor-line" style="color: #b2904f;"></i>-->
+        <!--                    <h3><a href="">Dirada Pack</a></h3>-->
+        <!--                  </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4">-->
+        <!--                  <div class="icon-box">-->
+        <!--                    <i class="ri-disc-line" style="color: #b20969;"></i>-->
+        <!--                    <h3><a href="">Moton Ideal</a></h3>-->
+        <!--                  </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4">-->
+        <!--                  <div class="icon-box">-->
+        <!--                    <i class="ri-base-station-line" style="color: #ff5828;"></i>-->
+        <!--                    <h3><a href="">Verdo Park</a></h3>-->
+        <!--                  </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-3 col-md-4 mt-4">-->
+        <!--                  <div class="icon-box">-->
+        <!--                    <i class="ri-fingerprint-line" style="color: #29cc61;"></i>-->
+        <!--                    <h3><a href="">Flavor Nivelanda</a></h3>-->
+        <!--                  </div>-->
+        <!--                </div> &ndash;&gt;-->
+        <!--            </div>-->
+
+        <!--        </div>-->
+        <!--    </section>&lt;!&ndash; End Features Section &ndash;&gt;-->
+
+        <!-- ======= Testimonials Section ======= -->
+        <!--    <section id="testimonials" class="testimonials section-bg">-->
+        <!--        <div class="container">-->
+
+        <!--            <div class="section-title" data-aos="fade-up">-->
+        <!--                <h2>Testimonios</h2>-->
+        <!--                <p>¿ Qué dicen nuestros clientes ? </p>-->
+        <!--            </div>-->
+
+        <!--            <div class="owl-carousel testimonials-carousel" data-aos="fade-up" data-aos-delay="200">-->
+
+        <!--                <div class="testimonial-wrap">-->
+        <!--                    <div class="testimonial-item">-->
+        <!--                        <img src="assets/img/testimonials/testimonials-1.jpeg" class="testimonial-img" alt="">-->
+        <!--                        <h3>Soledad Naula</h3>-->
+        <!--                        <h4>Cliente Frecuente</h4>-->
+        <!--                        <p>-->
+        <!--                            <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
+        <!--                            El trabajo en entregado por MUNDO ARTIS es excelente muy bueno en realidad, yo estoy-->
+        <!--                            encantada con su-->
+        <!--                            labor y les recomiendo que envíe hacer sus trabajos ya que es un trabajo muy satisfactorio-->
+        <!--                            en verdad.-->
+        <!--                            <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
+        <!--                        </p>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--                &lt;!&ndash; <div class="testimonial-wrap">-->
+        <!--                  <div class="testimonial-item">-->
+        <!--                    <img  src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">-->
+        <!--                    <h3>Sara Wilsson</h3>-->
+        <!--                    <h4>Designer</h4>-->
+        <!--                    <p>-->
+        <!--                      <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
+        <!--                      Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.-->
+        <!--                      <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
+        <!--                    </p>-->
+        <!--                  </div>-->
+        <!--                </div> &ndash;&gt;-->
+
+        <!--                &lt;!&ndash; <div class="testimonial-wrap">-->
+        <!--                  <div class="testimonial-item">-->
+        <!--                    <img  src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">-->
+        <!--                    <h3>Jena Karlis</h3>-->
+        <!--                    <h4>Store Owner</h4>-->
+        <!--                    <p>-->
+        <!--                      <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
+        <!--                      Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.-->
+        <!--                      <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
+        <!--                    </p>-->
+        <!--                  </div>-->
+        <!--                </div>-->
+
+        <!--                <div class="testimonial-wrap">-->
+        <!--                  <div class="testimonial-item">-->
+        <!--                    <img  src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">-->
+        <!--                    <h3>Matt Brandon</h3>-->
+        <!--                    <h4>Freelancer</h4>-->
+        <!--                    <p>-->
+        <!--                      <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
+        <!--                      Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.-->
+        <!--                      <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
+        <!--                    </p>-->
+        <!--                  </div>-->
+        <!--                </div> &ndash;&gt;-->
+
+        <!--                <div class="testimonial-wrap">-->
+        <!--                    <div class="testimonial-item">-->
+        <!--                        <img src="assets/img/testimonials/testimonials-5.jpeg" class="testimonial-img" alt="">-->
+        <!--                        <h3> Mishell Almachi</h3>-->
+        <!--                        <h4>Cliente Satisfecha</h4>-->
+        <!--                        <p>-->
+        <!--                            <i class="bx bxs-quote-alt-left quote-icon-left"></i>-->
+        <!--                            Muy satisfecha con el trabajo realizado por Mundo Artis, la elaboración y la calidad de sus-->
+        <!--                            acabados son-->
+        <!--                            excelentes.-->
+        <!--                            <i class="bx bxs-quote-alt-right quote-icon-right"></i>-->
+        <!--                        </p>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--            </div>-->
+
+        <!--        </div>-->
+        <!--    </section>&lt;!&ndash; End Testimonials Section &ndash;&gt;-->
+
+        <!-- ======= Portfolio Section ======= -->
+        <!--    <section id="portfolio" class="portfolio">-->
+        <!--        <div class="container">-->
+
+        <!--            <div class="section-title" data-aos="fade-up">-->
+        <!--                <h2>Catálogo</h2>-->
+        <!--                <p>Te ofrecemos varios diseños de acuerdo a tu necesidad </p>-->
+        <!--            </div>-->
+
+        <!--            <div class="row" data-aos="fade-up" data-aos-delay="200">-->
+        <!--                <div class="col-lg-12 d-flex justify-content-center">-->
+        <!--                    <ul id="portfolio-flters">-->
+        <!--                        <li data-filter="*" class="filter-active">Todos</li>-->
+        <!--                        <li data-filter=".filter-hogar">Hogar</li>-->
+        <!--                        <li data-filter=".filter-detalles">Detalles</li>-->
+        <!--                        <li data-filter=".filter-varios">Varios</li>-->
+        <!--                    </ul>-->
+        <!--                </div>-->
+        <!--            </div>-->
+        <!--            <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="400">-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-varios">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/1.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Mini School Book</h4>-->
+        <!--                            <p>Porta Utiles</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/1.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Mini School Book"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-detalles">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/2.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Porta Botellas Guitarra</h4>-->
+        <!--                            <p>Portabotellas</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/2.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Caja Portavino"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-hogar">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/3.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Porta 3 en 1</h4>-->
+        <!--                            <p>Porta Celular , Retrato, Reloj</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/3.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Porta 3 EN 1"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-hogar">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/4.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Ángel Padre Nuestro</h4>-->
+        <!--                            <p>Oración Padre Nuestro en forma de Ángel</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/4.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Ángel Padre Nuestro"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-fiesta">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/5.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Carrusel Cupcake</h4>-->
+        <!--                            <p>Decora tus fiestas con Mundo Artis</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/5.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Carrusel Cupcake"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-hogar">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/6.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Porta Vasos</h4>-->
+        <!--                            <p>Portavasos con Diseño Personalizado</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/6.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Porta Vasos"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-detalles">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/7.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Caja de Corazón</h4>-->
+        <!--                            <p>Detalles Personalizados</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/7.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Caja de Corazón"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-detalles">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/8.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Caja con Fotos</h4>-->
+        <!--                            <p>Detalles Personalizados</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/8.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Caja con Fotos"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-hogar">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/10.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Bandeja Desayunadora</h4>-->
+        <!--                            <p>Bandeja para desayuno Personalizada</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/10.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Bandeja Desayunadora"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-detalles">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/11.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Caja para Rosas y Chocolates</h4>-->
+        <!--                            <p>Detalles Personalizados</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/11.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Caja para Rosas y Chocolates"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-hogar">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/12.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Porta Cuchillos</h4>-->
+        <!--                            <p>Porta Cuchillos Guerrero</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/12.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Porta Cuchillos"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-detalles">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/13.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Rompecabezas Niños</h4>-->
+        <!--                            <p>Rompecabezas Personalizados para Niños</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/13.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Rompecabezas Personalizados para Niños"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+        <!--                <div class="col-lg-4 col-md-6 portfolio-item filter-hogar">-->
+        <!--                    <div class="portfolio-wrap">-->
+        <!--                        <img src="assets/img/portfolio/9.jpeg" class="img-fluid" alt="">-->
+        <!--                        <div class="portfolio-info">-->
+        <!--                            <h4>Mundi Genealógico</h4>-->
+        <!--                            <p>Portaretraros Familiar en forma de mapa mundi</p>-->
+        <!--                            <div class="portfolio-links">-->
+        <!--                                <a href="assets/img/portfolio/9.jpeg" data-gall="portfolioGallery" class="venobox"-->
+        <!--                                   title="Mundi Genealógico"><i-->
+        <!--                                        class="bx bx-plus"></i></a>-->
+        <!--                                <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                        class="bx bx-cart-alt"></i></a>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--            </div>-->
+
+        <!--        </div>-->
+        <!--    </section>&lt;!&ndash; End Portfolio Section &ndash;&gt;-->
+
+        <!-- ======= Team Section ======= -->
+        <!--    <section id="team" class="team section-bg">-->
+        <!--        <div class="container">-->
+
+        <!--            <div class="section-title" data-aos="fade-up">-->
+        <!--                <h2>Equipo</h2>-->
+        <!--                <p>Contamos con profesionales que haran de tus trabajos un sueño hecho realidad</p>-->
+        <!--            </div>-->
+
+        <!--            <div class="row">-->
+        <!--                <div class="col-lg-3 col-md-6 d-flex align-items-stretch mx-auto">-->
+        <!--                    <div class="member" data-aos="fade-up" data-aos-delay="400">-->
+        <!--                        <div class="member-img">-->
+        <!--                            <img src="assets/img/team/team-3.jpeg" class="img-fluid" alt="">-->
+        <!--                            <div class="social">-->
+        <!--                                <a href="https://www.facebook.com/carlos.alvear.334"><i-->
+        <!--                                        class="icofont-facebook"></i></a>-->
+        <!--                                <a href=""><i class="icofont-instagram"></i></a>-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                        <div class="member-info">-->
+        <!--                            <h4>Carlos Alvear</h4>-->
+        <!--                            <span>Gerente General</span>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--            </div>-->
+
+        <!--        </div>-->
+        <!--    </section>&lt;!&ndash; End Team Section &ndash;&gt;-->
+
+        <!-- ======= Pricing Section ======= -->
+        <!--    <section id="pricing" class="pricing">-->
+        <!--        <div class="container">-->
+
+        <!--            <div class="section-title">-->
+        <!--                <h2>Precios</h2>-->
+        <!--                <p>Mira los precios que tenemos para ti</p>-->
+        <!--            </div>-->
+
+        <!--            <div class="row ">-->
+
+        <!--                &lt;!&ndash; Tarjeta de precios <div class="col-lg-4 col-md-6">-->
+        <!--                  <div class="box" data-aos="zoom-in-right" data-aos-delay="200">-->
+        <!--                    <h3>Free</h3>-->
+        <!--                    <h4><sup>$</sup>0<span> / month</span></h4>-->
+        <!--                    <ul>-->
+        <!--                      <li>Aida dere</li>-->
+        <!--                      <li>Nec feugiat nisl</li>-->
+        <!--                      <li>Nulla at volutpat dola</li>-->
+        <!--                      <li class="na">Pharetra massa</li>-->
+        <!--                      <li class="na">Massa ultricies mi</li>-->
+        <!--                    </ul>-->
+        <!--                    <div class="btn-wrap">-->
+        <!--                      <a href="#" class="btn-buy">Buy Now</a>-->
+        <!--                    </div>-->
+        <!--                  </div>-->
+        <!--                </div> &ndash;&gt;-->
+
+        <!--                <div class="col-lg-4 col-md-6 mt-4 mt-md-0 mx-auto">-->
+        <!--                    <div class="box recommended" data-aos="zoom-in" data-aos-delay="100">-->
+        <!--                        <h3>Servicio de Corte Laser | Grabado Laser</h3>-->
+        <!--                        <h4><sup>$</sup>0.35 ctvs<span> / minuto</span></h4>-->
+        <!--                        <ul>-->
+        <!--                            <li>ACRILICO</li>-->
+        <!--                            <li>MADERA</li>-->
+        <!--                            <li>MDF</li>-->
+        <!--                            <li>CARTÓN</li>-->
+        <!--                            <li>FOMIX</li>-->
+        <!--                        </ul>-->
+        <!--                        <div class="btn-wrap">-->
+        <!--                            <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"-->
+        <!--                               class="btn-buy">Lo quiero </a>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--                &lt;!&ndash;  Tarjeta de precios <div class="col-lg-4 col-md-6 mt-4 mt-lg-0">-->
+        <!--                  <div class="box" data-aos="zoom-in-left" data-aos-delay="200">-->
+        <!--                    <h3>Developer</h3>-->
+        <!--                    <h4><sup>$</sup>29<span> / month</span></h4>-->
+        <!--                    <ul>-->
+        <!--                      <li>Aida dere</li>-->
+        <!--                      <li>Nec feugiat nisl</li>-->
+        <!--                      <li>Nulla at volutpat dola</li>-->
+        <!--                      <li>Pharetra massa</li>-->
+        <!--                      <li>Massa ultricies mi</li>-->
+        <!--                    </ul>-->
+        <!--                    <div class="btn-wrap">-->
+        <!--                      <a href="#" class="btn-buy">Buy Now</a>-->
+        <!--                    </div>-->
+        <!--                  </div>-->
+        <!--                </div> &ndash;&gt;-->
+
+        <!--            </div>-->
+
+        <!--        </div>-->
+        <!--    </section>&lt;!&ndash; End Pricing Section &ndash;&gt;-->
+
+        <!-- ======= F.A.Q Section ======= -->
+        <!-- <section id="faq" class="faq">
+  <div class="container">
+
+    <div class="section-title" data-aos="fade-up">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="row faq-item d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="100">
+      <div class="col-lg-5">
+        <i class="ri-question-line"></i>
+        <h4>Non consectetur a erat nam at lectus urna duis?</h4>
+      </div>
+      <div class="col-lg-7">
+        <p>
+          Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.
+        </p>
+      </div>
+    </div> -->
+        <!-- End F.A.Q Item-->
+
+        <!-- <div class="row faq-item d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="200">
+      <div class="col-lg-5">
+        <i class="ri-question-line"></i>
+        <h4>Feugiat scelerisque varius morbi enim nunc faucibus a pellentesque?</h4>
+      </div>
+      <div class="col-lg-7">
+        <p>
+          Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium. Est pellentesque elit ullamcorper dignissim.
+        </p>
+      </div>
+    </div> -->
+        <!-- End F.A.Q Item-->
+
+        <!-- <div class="row faq-item d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="300">
+      <div class="col-lg-5">
+        <i class="ri-question-line"></i>
+        <h4>Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi?</h4>
+      </div>
+      <div class="col-lg-7">
+        <p>
+          Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit. Rutrum tellus pellentesque eu tincidunt. Lectus urna duis convallis convallis tellus.
+        </p>
+      </div>
+    </div> -->
+        <!-- End F.A.Q Item-->
+
+        <!-- <div class="row faq-item d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="400">
+      <div class="col-lg-5">
+        <i class="ri-question-line"></i>
+        <h4>Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla?</h4>
+      </div>
+      <div class="col-lg-7">
+        <p>
+          Aperiam itaque sit optio et deleniti eos nihil quidem cumque. Voluptas dolorum accusantium sunt sit enim. Provident consequuntur quam aut reiciendis qui rerum dolorem sit odio. Repellat assumenda soluta sunt pariatur error doloribus fuga.
+        </p>
+      </div>
+    </div> -->
+        <!-- End F.A.Q Item-->
+
+        <!-- <div class="row faq-item d-flex align-items-stretch" data-aos="fade-up" data-aos-delay="500">
+      <div class="col-lg-5">
+        <i class="ri-question-line"></i>
+        <h4>Tempus quam pellentesque nec nam aliquam sem et tortor consequat?</h4>
+      </div>
+      <div class="col-lg-7">
+        <p>
+          Molestie a iaculis at erat pellentesque adipiscing commodo. Dignissim suspendisse in est ante in. Nunc vel risus commodo viverra maecenas accumsan. Sit amet nisl suscipit adipiscing bibendum est. Purus gravida quis blandit turpis cursus in
+        </p>
+      </div>
+    </div> -->
+        <!-- End F.A.Q Item-->
+
+        <!--</div>
+</section>  End F.A.Q Section -->
+
+        <!-- ======= Contact Section ======= -->
+        <!--    <section id="contact" class="contact">-->
+        <!--        <div class="container">-->
+
+        <!--            <div class="section-title" data-aos="fade-up">-->
+        <!--                <h2>Contáctanos</h2>-->
+        <!--            </div>-->
+
+        <!--            <div class="row">-->
+
+        <!--                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">-->
+        <!--                    <div class="contact-about">-->
+        <!--                        <h3>Mundo Artis</h3>-->
+        <!--                        <p>Una empresa dedicada a la elaboración de una amplia variedad de productos personizados.-->
+        <!--                            Además ponemos-->
+        <!--                            a su disposición nuestro servicio-->
+        <!--                            de corte laser al mejor precio del mercado. Trabajamos con varios tipos de materiales como:-->
+        <!--                            mdf,-->
+        <!--                            acrílico, cartón, fomix y más.-->
+        <!--                        </p>-->
+        <!--                        <div class="social-links">-->
+        <!--                            <a href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"-->
+        <!--                               class="whatsapp"><i class="icofont-whatsapp"></i></a>-->
+        <!--                            <a href="https://www.facebook.com/MundoArtis" class="facebook"><i-->
+        <!--                                    class="icofont-facebook"></i></a>-->
+        <!--                            <a href="https://www.instagram.com/mundo_artis2020/?hl=es-la" class="instagram"><i-->
+        <!--                                    class="icofont-instagram"></i></a>-->
+        <!--                        </div>-->
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--                <div class="col-lg-3 col-md-6 mt-4 mt-md-0" data-aos="fade-up" data-aos-delay="200">-->
+        <!--                    <div class="info">-->
+        <!--                        <div>-->
+        <!--                            <a href="https://goo.gl/maps/XLcCkHw1tYNb1vkJ8"><i class="ri-map-pin-line"></i></a>-->
+        <!--                            <p>Tabiazo y Betty Paredes<br>Conjunto San Isidro Casa #4<br>Quito, Ecuador</p>-->
+        <!--                        </div>-->
+
+        <!--                        <div>-->
+        <!--                            <i class="ri-mail-send-line"></i>-->
+        <!--                            <p>alve.carlos@gmail.com</p>-->
+        <!--                        </div>-->
+
+        <!--                        <div>-->
+        <!--                            <a-->
+        <!--                                    href="https://api.whatsapp.com/send?phone=593978759441&text=Hola,%20Mundo%20Artis%20necesito%20informaci%C3%B3n%20sobre%20tus%20productos%20y/o%20servicios"><i-->
+        <!--                                    class="ri-phone-line"></i></a>-->
+        <!--                            <p>+593 978789647</p><br>-->
+        <!--                            <p>+593 978759441-->
+        <!--                            </p>-->
+        <!--                        </div>-->
+
+        <!--                    </div>-->
+        <!--                </div>-->
+
+        <!--                <div class="col-lg-5 col-md-12" data-aos="fade-up" data-aos-delay="300">-->
+        <!--                    <form action="forms/contact.php" method="post" role="form" class="php-email-form">-->
+        <!--                        <div class="form-group">-->
+        <!--                            <input type="text" name="name" class="form-control" id="name" placeholder="Nombre"-->
+        <!--                                   data-rule="minlen:4"-->
+        <!--                                   data-msg="Por favor ingresa tu nombre (mínimo 4 caracteres)"/>-->
+        <!--                            <div class="validate"></div>-->
+        <!--                        </div>-->
+        <!--                        <div class="form-group">-->
+        <!--                            <input type="email" class="form-control" name="email" id="email" placeholder="Email"-->
+        <!--                                   data-rule="email"-->
+        <!--                                   data-msg="Ingresa un email válido"/>-->
+        <!--                            <div class="validate"></div>-->
+        <!--                        </div>-->
+        <!--                        <div class="form-group">-->
+        <!--                            <input type="text" class="form-control" name="subject" id="subject" placeholder="Asunto"-->
+        <!--                                   data-rule="minlen:4" data-msg="Ingresa el asunto del mensaje (mínimo 8 caracteres)"/>-->
+        <!--                            <div class="validate"></div>-->
+        <!--                        </div>-->
+        <!--                        <div class="form-group">-->
+        <!--                <textarea class="form-control" name="message" rows="5" data-rule="required"-->
+        <!--                          data-msg="Escribenos un mensaje" placeholder="Mensaje"></textarea>-->
+        <!--                            <div class="validate"></div>-->
+        <!--                        </div>-->
+        <!--                        <div class="mb-3">-->
+        <!--                            <div class="loading">Cargando</div>-->
+        <!--                            <div class="error-message"></div>-->
+        <!--                            <div class="sent-message">Tu mensaje ha sido enviado. Gracias! Pronto nos pondremos en-->
+        <!--                                contacto contigo-->
+        <!--                            </div>-->
+        <!--                        </div>-->
+        <!--                        <div class="text-center">-->
+        <!--                            <button type="submit">Enviar mensaje</button>-->
+        <!--                        </div>-->
+        <!--                    </form>-->
+        <!--                </div>-->
+
+        <!--            </div>-->
+
+        <!--        </div>-->
+        <!--    </section>&lt;!&ndash; End Contact Section &ndash;&gt;-->
+
+    </main><!-- End #main -->
+
+    <!-- ======= Footer ======= -->
+    <!--<footer id="footer">-->
+    <!--    <div class="container">-->
+    <!--        <div class="row d-flex align-items-center">-->
+    <!--            <div class="col-lg-6 text-lg-left text-center">-->
+    <!--                <div class="copyright">-->
+    <!--                    &copy; Copyright <strong>Derep Company</strong>. All Rights Reserved-->
+    <!--                </div>-->
+    <!--                <div class="credits">-->
+    <!--                    &lt;!&ndash; All the links in the footer should remain intact. &ndash;&gt;-->
+    <!--                    &lt;!&ndash; You can delete the links only if you purchased the pro version. &ndash;&gt;-->
+    <!--                    &lt;!&ndash; Licensing information: https://bootstrapmade.com/license/ &ndash;&gt;-->
+    <!--                    &lt;!&ndash; Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/vesperr-free-bootstrap-template/ &ndash;&gt;-->
+    <!--                    Designed by <a href="https://bootstrapmade.com/">Ing. Estefano Pérez - </a><a-->
+    <!--                        href="www.derepcompany.com">Derep Company</a>-->
+    <!--                </div>-->
+    <!--            </div>-->
+    <!--            <div class="col-lg-6">-->
+    <!--                <nav class="footer-links text-lg-right text-center pt-2 pt-lg-0">-->
+    <!--                    <a href="#intro" class="scrollto">Inicio</a>-->
+    <!--                    <a href="#about" class="scrollto">Acerca</a>-->
+    <!--                </nav>-->
+    <!--            </div>-->
+    <!--        </div>-->
+    <!--    </div>-->
+    <!--</footer>&lt;!&ndash; End Footer &ndash;&gt;-->
+
+    <!--<a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>-->
+    <a href="https://wa.me/+593984253813" class="whatsapp-button" target="_blank" style="
+       display: inline-flex;
+       align-items: center;
+       justify-content: center;
+       width: 60px;
+       height: 60px;
+       background-color: #25D366;
+       color: white;
+       font-size: 32px;
+       border: 3px solid white;
+       border-radius: 50%;
+       text-decoration: none;
+       box-shadow: 0 0 10px rgba(0,0,0,0.2);
+   ">
+        <i class="icofont-brand-whatsapp"></i>
+    </a>
+
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/jquery/jquery.min.js"></script>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
+    <script src="assets/vendor/counterup/counterup.min.js"></script>
+    <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/venobox/venobox.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+
+    <!-- Template Main JS File -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        $(document).ready(function () {
+            $(".owl-carousel").owlCarousel({
+                loop: true, // Habilita el loop infinito
+                margin: 10, // Espacio entre las tarjetas
+                nav: true, // Habilita los botones de navegación (anterior/siguiente)
+                dots: true, // Muestra los indicadores de navegación (puntos inferiores)
+                autoplay: true, // Reproducción automática
+                autoplayTimeout: 3000, // Tiempo entre cada transición (en milisegundos)
+                autoplayHoverPause: true, // Detiene el autoplay cuando pasas el cursor por encima
+                responsive: { // Configuraciones responsivas para distintos tamaños de pantalla
+                    0: {
+                        items: 1 // 1 tarjeta visible en pantallas pequeñas
+                    },
+                    600: {
+                        items: 1 // 2 tarjetas visibles en pantallas medianas
+                    },
+                    1000: {
+                        items: 1 // 3 tarjetas visibles en pantallas grandes
+                    }
+                }
+            });
+        });
+
+    </script>
+</body>
+
+</html>

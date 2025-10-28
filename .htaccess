@@ -1,0 +1,32 @@
+# Activar mod_rewrite
+RewriteEngine On
+
+# Excluir cualquier ruta que contenga ajax.php, independientemente de su ubicación o parámetros
+RewriteCond %{REQUEST_URI} form\.php [NC]
+RewriteRule ^ - [L]
+
+# Ocultar la extensión .php de los archivos que no son "ajax.php"
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
+
+# Redirigir URLs con .php a URLs sin extensión
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.php\s [NC]
+RewriteRule ^ %1 [R=301,L]
+
+
+# Ocultar la extensión .php de los archivos que no son "ajax.php"
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# Redirigir URLs con .html a URLs sin extensión
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.html\s [NC]
+RewriteRule ^ %1 [R=301,L]
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php82” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
